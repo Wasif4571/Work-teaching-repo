@@ -18,6 +18,6 @@
  } 
  
  public String getInfo() { 
-    return name + " (" + damage + " " element + "DMG)";
+   return name + " (" + damage + " " + element + " DMG)";
   }
  }

@@ -10,7 +10,7 @@ public class GameLauncher {
     customHero.printCharacterSheet(); 
     System.out.println();
     starterHero.printCharacterSheet();
-    System.out.printCharacterSheet();
+    starterHero.printCharacterSheet();
     clonedHero.printCharacterSheet();
 {
  }
