@@ -10,8 +10,8 @@ public class Hero extends Character {
         this.equippedweapon = equippedWeapon;
  } 
  
- Public Hero(String name, String heroClass) {
-    this(name, 1, 100, heroClass, 50, new Weapon());
+   Public hero(String name, String heroClass) {
+      this(name, 1, 100, heroClass, 50, new Weapon());
  }
 
  public Hero(Hero other) { 
